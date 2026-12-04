@@ -119,7 +119,7 @@ async function processJob(job) {
   try {
     const replyMessage = dmSuccess
       ? getRandomReply()
-      : "Auto send failed, please share the reel in my DM, will respond there";
+      : "Auto DM failed, please grab the link from this reel or from my status or status highlights";
 
     await axios.post(
       `${GRAPH}/${job.comment_id}/replies`,
